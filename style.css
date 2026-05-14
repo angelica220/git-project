@@ -1,4 +1,9 @@
 body {
-    background-color: bisque;
+    background-color: rgb(250, 196, 255);
     color: black;
+}
+
+h1 {
+    text-decoration: uppercase;
+    color: rgb(89, 0, 231);
 }
